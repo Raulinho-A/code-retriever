@@ -1,0 +1,55 @@
+# === Entorno virtual ===
+.env
+venv
+*.env
+
+# === Cachés y compilados ===
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.dll
+
+# === Datos locales ===
+data/
+codepr/data/
+*.csv
+*.tsv
+*.json
+*.xlsx
+*.zip
+*.tar
+*.gz
+
+# === Modelos y embeddings ===
+*.bin
+*.h5
+*.pt
+*.pkl
+*.joblib
+*.npy
+*.npz
+
+# === Logs y salidas ===
+*.log
+*.out
+*.err
+
+# === Jupyter notebooks y checkpoints ===
+.ipynb_checkpoints/
+*.nbconvert.ipynb
+
+# === Configuración local de VSCode / IDE ===
+.vscode/
+.idea/
+*.code-workspace
+
+# === Archivos del sistema ===
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# === Git / Temp ===
+*.swp
+*.swo
